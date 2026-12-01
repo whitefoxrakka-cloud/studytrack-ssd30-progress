@@ -23,16 +23,17 @@ implementasi tetap bersih dan mudah ditelusuri.
 
 | No | Keluaran | Berkas |
 |:--:|----------|--------|
-| 1 | Laporan Bab I–IV format Word | [study-track-bab-1-4.docx](laporan/study-track-bab-1-4.docx) |
-| 2 | Laporan Bab I–IV format PDF (70 halaman) | [study-track-bab-1-4.pdf](laporan/study-track-bab-1-4.pdf) |
+| 1 | Laporan akhir Bab I–VI format Word | [study-track-laporan-akhir.docx](laporan/study-track-laporan-akhir.docx) |
+| 2 | Laporan akhir Bab I–VI format PDF (82 halaman) | [study-track-laporan-akhir.pdf](laporan/study-track-laporan-akhir.pdf) |
 | 3 | Dokumen perancangan UML (Tahap 3) | [tahap-3-perancangan-uml.md](laporan/tahap-3-perancangan-uml.md) |
 | 4 | Dokumen arsitektur, basis data, antarmuka (Tahap 4) | [tahap-4-arsitektur-basis-data.md](laporan/tahap-4-arsitektur-basis-data.md) |
 | 5 | Presentasi Tahap 1–4 (22 slide) | [study-track-tahap-1-4.pptx](presentasi/study-track-tahap-1-4.pptx) |
 | 6 | Logbook mingguan per anggota | [logbook/](logbook/README.md) |
 | 7 | Daftar pustaka 10 entri APA 7 + peta sitasi | [daftar-pustaka.md](laporan/daftar-pustaka.md) |
 | 8 | Prompt siap tempel untuk Canva AI | [prompt-canva.md](presentasi/prompt-canva.md) |
+| 9 | Dokumentasi pengujian + skrip yang dapat dijalankan ulang | [pengujian/](pengujian/README.md) |
 
-Laporan Bab I–IV memakai **10 rujukan** bergaya APA edisi ke-7 (format Mendeley),
+Laporan Bab I–VI memakai **10 rujukan** bergaya APA edisi ke-7 (format Mendeley),
 dengan sitasi dalam teks di Bab I–IV dan Daftar Pustaka berindentasi menggantung di
 halaman terakhir. Rincian tiap rujukan dan letak pemakaiannya ada di
 [`laporan/daftar-pustaka.md`](laporan/daftar-pustaka.md).
@@ -47,15 +48,18 @@ halaman terakhir. Rincian tiap rujukan dan letak pemakaiannya ada di
 | 2 | Analisis Kebutuhan Sistem | Dokumen analisis kebutuhan | **Selesai** | [Buka](laporan/tahap-2-analisis-kebutuhan.md) |
 | 3 | Perancangan Sistem (UML) | Use Case, Activity, Sequence, Class Diagram | **Selesai** | [Buka](laporan/tahap-3-perancangan-uml.md) |
 | 4 | Perancangan Sistem & Basis Data | Arsitektur, ERD, rancangan antarmuka | **Selesai** | [Buka](laporan/tahap-4-arsitektur-basis-data.md) |
-| 5 | Implementasi Aplikasi | Aplikasi berjalan + source code | Sedang berjalan¹ | [Repo kode](https://github.com/whitefoxrakka-cloud/studytrack-ssd30) |
-| 6 | Pengujian Perangkat Lunak | Dokumen pengujian | Sebagian² | — |
-| 7 | User Acceptance Testing | Dokumen hasil UAT | Belum | — |
-| 8 | Evaluasi dan Penyelesaian | Aplikasi final | Belum | — |
+| 5 | Implementasi Aplikasi | Aplikasi berjalan + source code | **Selesai** | [Repo kode](https://github.com/whitefoxrakka-cloud/studytrack-ssd30) |
+| 6 | Pengujian Perangkat Lunak | Dokumen pengujian | **Selesai** | [Bab V](laporan/study-track-laporan-akhir.pdf) |
+| 7 | User Acceptance Testing | Dokumen hasil UAT | Sebagian¹ | [Bab V §5.6](laporan/study-track-laporan-akhir.pdf) |
+| 8 | Evaluasi dan Penyelesaian | Aplikasi final | **Selesai** | [Bab VI](laporan/study-track-laporan-akhir.pdf) |
 
-> ¹ Versi web sudah berjalan penuh dan mencakup seluruh 11 kebutuhan fungsional. Versi final
-> (Flask + SQLite + scikit-learn) belum dikerjakan.
-> ² Uji unit (8 uji) sudah otomatis dan lulus; integration test, black-box test, dan dokumentasi
-> pengujian formal belum disusun.
+> ¹ Instrumen, prosedur, dan kriteria penafsiran UAT sudah final dan tercetak pada Bab V
+> §5.6. Skor responden belum terkumpul, karena pengambilan data melibatkan orang di luar
+> kelompok. Rekapitulasi dapat ditambahkan tanpa mengubah struktur bab.
+>
+> Catatan Tahap 5: versi web sudah berjalan penuh dan mencakup seluruh 11 kebutuhan
+> fungsional. Backend Flask + SQLite + scikit-learn belum dipasang — rancangan basis datanya
+> sudah diuji, tetapi penyimpanan yang berjalan masih localStorage.
 
 ---
 
@@ -69,13 +73,19 @@ studytrack-ssd30-progress/
 │  ├─ tahap-2-analisis-kebutuhan.md           aktor, 11 FR, 17 NFR, proses bisnis, data, prioritas
 │  ├─ tahap-3-perancangan-uml.md              1 use case, 5 activity, 5 sequence, 1 class diagram
 │  ├─ tahap-4-arsitektur-basis-data.md        arsitektur, ERD + DDL, antarmuka, teknologi, integrasi
-│  ├─ study-track-bab-1-4.docx                laporan lengkap Bab I–IV (Word)
-│  ├─ study-track-bab-1-4.pdf                 laporan lengkap Bab I–IV (PDF, 70 hlm)
+│  ├─ study-track-laporan-akhir.docx          laporan lengkap Bab I–VI (Word)
+│  ├─ study-track-laporan-akhir.pdf           laporan lengkap Bab I–VI (PDF, 82 hlm)
 │  ├─ daftar-pustaka.md                       10 rujukan APA 7 + peta sitasi
 │  └─ img/                                    10 tangkapan layar aplikasi
 ├─ presentasi/
 │  ├─ study-track-tahap-1-4.pptx              presentasi Tahap 1–4
 │  └─ prompt-canva.md                         prompt siap tempel untuk Canva AI
+├─ pengujian/
+│  ├─ README.md                              cara menjalankan dan daftar kasus uji
+│  ├─ uji_ds.mjs                             5 uji integrasi + 6 uji komponen Data Sains
+│  ├─ uji_bb.mjs                             14 uji kotak hitam lewat DevTools Protocol
+│  ├─ hasil-ds.json                          keluaran uji integrasi dan Data Sains
+│  └─ hasil-bb.json                          keluaran uji kotak hitam
 ├─ logbook/
 │  ├─ README.md                               aturan pencatatan & matriks kontribusi
 │  ├─ minggu-00.md                            persiapan: kelompok & tema
@@ -230,3 +240,4 @@ struktur variabel dan metode analisis tidak berubah. Rincian ada di
 | 21 November 2026 | v1.1 | Identitas kelompok dan pembagian tugas per FR diisi |
 | 27 November 2026 | v1.2 | Laporan Tahap 3 dan Tahap 4, laporan Bab I–IV (DOCX/PDF), PPT, dan logbook ditambahkan |
 | 1 Desember 2026 | v1.3 | Laporan final: 10 rujukan APA 7 + sitasi dalam teks, peta sitasi, prompt Canva AI, alamat aplikasi pindah ke studys.ghothys.my.id |
+| 1 Desember 2026 | v1.4 | Bab V (pengujian) dan Bab VI (penutup) ditambahkan; laporan menjadi Bab I–VI, 82 halaman; 33 kasus uji dijalankan dan didokumentasikan |
