@@ -51,7 +51,7 @@ Susunan slide:
 17. Teknologi: HTML, CSS, JavaScript tanpa kerangka, Node untuk pengujian.
 18. Alur Data Sains: standardisasi z-score, k-means++, iterasi, silhouette.
 19. Hasil: k=3, silhouette 0,355, SSE 162, stabil dalam 5 iterasi.
-20. Pengujian: 8 dari 8 kasus uji lulus, 3.061 baris kode, 148 KB muatan awal.
+20. Pengujian: 8 dari 8 kasus uji lulus, 3.187 baris kode, 153 KB muatan awal.
 21. Keterbatasan dan rencana lanjut: basis data relasional sudah dirancang,
     belum dipasang; survei asli belum terkumpul.
 22. Penutup: tautan aplikasi dan repositori, terima kasih.
@@ -90,7 +90,7 @@ Tempel satu blok per slide, atau pakai sebagai isi Canva Docs lalu
 | 17 | Teknologi | HTML, CSS, JavaScript tanpa kerangka; Node untuk uji; tanpa build step | daftar ringkas, tanpa deretan logo |
 | 18 | Alur Data Sains | z-score → k-means++ (bibit 42) → iterasi → silhouette | diagram pipa mendatar |
 | 19 | Hasil | k=3 · silhouette 0,355 · SSE 162 · 5 iterasi · cluster 30/28/32 | empat angka besar, satu grafik sebar |
-| 20 | Pengujian | 8/8 kasus uji lulus · 3.061 baris kode · 148 KB muatan awal | angka monospace, tanpa centang besar |
+| 20 | Pengujian | 8/8 kasus uji lulus · 3.187 baris kode · 153 KB muatan awal | angka monospace, tanpa centang besar |
 | 21 | Keterbatasan | Basis data sudah dirancang, belum dipasang; dataset masih sintetis | dua kolom: sudah / belum |
 | 22 | Penutup | studys.ghothys.my.id · github.com/whitefoxrakka-cloud/studytrack-ssd30 | satu baris tautan, tanpa ajakan berlebihan |
 
