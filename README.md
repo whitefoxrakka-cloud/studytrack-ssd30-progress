@@ -14,7 +14,7 @@ implementasi tetap bersih dan mudah ditelusuri.
 | **Fakultas** | Sains dan Teknologi |
 | **Institusi** | UIN K.H. Abdurrahman Wahid Pekalongan |
 | **Komponen Data Sains** | Clustering (K-Means) + regresi linear sederhana |
-| **Aplikasi (live)** | <https://whitefoxrakka-cloud.github.io/studytrack-ssd30/?demo=1> |
+| **Aplikasi (live)** | <https://studys.ghothys.my.id/> · cermin: <https://whitefoxrakka-cloud.github.io/studytrack-ssd30/> |
 | **Repositori kode** | <https://github.com/whitefoxrakka-cloud/studytrack-ssd30> |
 
 ---
@@ -29,6 +29,13 @@ implementasi tetap bersih dan mudah ditelusuri.
 | 4 | Dokumen arsitektur, basis data, antarmuka (Tahap 4) | [tahap-4-arsitektur-basis-data.md](laporan/tahap-4-arsitektur-basis-data.md) |
 | 5 | Presentasi Tahap 1–4 (22 slide) | [study-track-tahap-1-4.pptx](presentasi/study-track-tahap-1-4.pptx) |
 | 6 | Logbook mingguan per anggota | [logbook/](logbook/README.md) |
+| 7 | Daftar pustaka 10 entri APA 7 + peta sitasi | [daftar-pustaka.md](laporan/daftar-pustaka.md) |
+| 8 | Prompt siap tempel untuk Canva AI | [prompt-canva.md](presentasi/prompt-canva.md) |
+
+Laporan Bab I–IV memakai **10 rujukan** bergaya APA edisi ke-7 (format Mendeley),
+dengan sitasi dalam teks di Bab I–IV dan Daftar Pustaka berindentasi menggantung di
+halaman terakhir. Rincian tiap rujukan dan letak pemakaiannya ada di
+[`laporan/daftar-pustaka.md`](laporan/daftar-pustaka.md).
 
 ---
 
@@ -63,10 +70,12 @@ studytrack-ssd30-progress/
 │  ├─ tahap-3-perancangan-uml.md              1 use case, 5 activity, 5 sequence, 1 class diagram
 │  ├─ tahap-4-arsitektur-basis-data.md        arsitektur, ERD + DDL, antarmuka, teknologi, integrasi
 │  ├─ study-track-bab-1-4.docx                laporan lengkap Bab I–IV (Word)
-│  ├─ study-track-bab-1-4.pdf                 laporan lengkap Bab I–IV (PDF)
+│  ├─ study-track-bab-1-4.pdf                 laporan lengkap Bab I–IV (PDF, 70 hlm)
+│  ├─ daftar-pustaka.md                       10 rujukan APA 7 + peta sitasi
 │  └─ img/                                    10 tangkapan layar aplikasi
 ├─ presentasi/
-│  └─ study-track-tahap-1-4.pptx              presentasi Tahap 1–4
+│  ├─ study-track-tahap-1-4.pptx              presentasi Tahap 1–4
+│  └─ prompt-canva.md                         prompt siap tempel untuk Canva AI
 ├─ logbook/
 │  ├─ README.md                               aturan pencatatan & matriks kontribusi
 │  ├─ minggu-00.md                            persiapan: kelompok & tema
@@ -220,3 +229,4 @@ struktur variabel dan metode analisis tidak berubah. Rincian ada di
 | 21 November 2026 | v1.0 | Laporan Tahap 1 dan Tahap 2 disusun; lampiran dataset ditambahkan |
 | 21 November 2026 | v1.1 | Identitas kelompok dan pembagian tugas per FR diisi |
 | 27 November 2026 | v1.2 | Laporan Tahap 3 dan Tahap 4, laporan Bab I–IV (DOCX/PDF), PPT, dan logbook ditambahkan |
+| 1 Desember 2026 | v1.3 | Laporan final: 10 rujukan APA 7 + sitasi dalam teks, peta sitasi, prompt Canva AI, alamat aplikasi pindah ke studys.ghothys.my.id |
