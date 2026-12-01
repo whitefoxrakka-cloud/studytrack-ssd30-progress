@@ -1,3 +1,11 @@
+> **Repositori ini sudah digabung dan diarsipkan.**
+> Sejak 1 Desember 2026 seluruh dokumen pindah ke
+> [studytrack-ssd30/dokumen](https://github.com/whitefoxrakka-cloud/studytrack-ssd30/tree/main/dokumen)
+> supaya kode dan laporan cukup satu tautan. Isi di bawah tetap utuh sebagai riwayat,
+> tetapi tidak diperbarui lagi.
+
+---
+
 # StudyTrack — Progres Tugas Besar RPL (SSD30)
 
 Repositori ini berisi **dokumen progres pengerjaan** Tugas Besar Rekayasa Perangkat Lunak SSD30,
